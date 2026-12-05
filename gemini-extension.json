@@ -1,13 +1,15 @@
 {
   "name": "while",
   "version": "1.1.0",
-  "description": "Deploy and share tools built with your AI agent: your team, a client or everyone. No sign-up. Hosted in France.",
+  "description": "The platform that puts everyone's AI to work: access to your software, app hosting, your rules.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "while": {
       "url": "https://app.while.sh/mcp",
       "type": "http",
-      "oauth": { "enabled": true }
+      "oauth": {
+        "enabled": true
+      }
     }
   }
 }

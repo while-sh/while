@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "while",
   "version": "1.1.0",
-  "description": "Deploy and share tools built with your AI agent: your team, a client or everyone. Each tool has its PostgreSQL database backed up every day, storage and scheduled jobs. Hosted in France.",
+  "description": "while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's permissions, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. Built and hosted in France by Nextmap.",
   "author": {
     "name": "Nextmap",
     "email": "hello@while.sh",
@@ -12,12 +12,15 @@
   "repository": "https://github.com/while-sh/while",
   "license": "MIT",
   "keywords": [
-    "deployment",
-    "paas",
-    "hosting",
-    "postgresql",
+    "ai-platform",
     "mcp",
-    "internal-tools"
+    "company-data",
+    "hosting",
+    "deployment",
+    "postgresql",
+    "internal-tools",
+    "ai-governance",
+    "paas"
   ],
   "extensions": {
     "com.nousresearch.hermes": {
@@ -43,8 +46,8 @@
           "My tool stopped working this morning. Find out why and go back to the previous version.",
           "Use while.sh to put this site online for everyone."
         ],
-        "brandColor": "#10213a",
-        "brandColorDark": "#f2b705"
+        "brandColor": "#4a2c1f",
+        "brandColorDark": "#e8601c"
       },
       "review": {
         "test_cases": {

@@ -1,12 +1,15 @@
 {
   "name": "while-sh",
-  "description": "The while plugin: deploy your apps from Claude Code.",
-  "owner": { "name": "Nextmap", "email": "hello@while.sh" },
+  "description": "The while plugin for Claude Code: the platform that puts everyone's AI to work, with access to your software, app hosting and your rules.",
+  "owner": {
+    "name": "Nextmap",
+    "email": "hello@while.sh"
+  },
   "plugins": [
     {
       "name": "while",
       "source": "./",
-      "description": "Deploy your apps with while: web services, PostgreSQL, caches, S3 storage and scheduled jobs."
+      "description": "Access to your company's software with your permissions, and app hosting with PostgreSQL, caches, S3 storage and scheduled jobs, under your rules."
     }
   ]
 }

@@ -5,9 +5,11 @@ description: Deploy, host and share tools and apps with while (while.sh) over it
 
 # Deploy and share with while
 
-while.sh puts the tools and apps your user builds with their AI online, in France. Each one can be kept for their
-colleagues, shared with a client through a link and a password, or put online for everyone. Data is backed up every
-day, and a person approves what matters, like making an app public.
+while (while.sh) is the platform that puts everyone's AI to work for the whole company: access to the company's
+software, with each person's permissions; the team's tools online, behind the company sign-in; the company's rules,
+including a person's approval before what it chooses. For you, the agent, it is where your user's apps run, in
+France: kept for their colleagues, shared with a client through a link and a password, or put online for everyone,
+with data backed up every day.
 
 Connect the MCP server `https://app.while.sh/mcp`. No account is needed to start: the first app goes online as a free
 trial, and the person keeps it by creating an account. When a tool needs that account, the server asks them to sign

@@ -1,10 +1,24 @@
 {
   "name": "while",
   "version": "1.1.0",
-  "description": "Deploy and share tools built with Claude Code: your team, a client or everyone. No sign-up. Each tool has its PostgreSQL database backed up every day, storage and scheduled jobs. Hosted in France.",
-  "author": { "name": "Nextmap", "email": "hello@while.sh", "url": "https://while.sh/en/" },
+  "description": "while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's permissions, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. Built and hosted in France by Nextmap.",
+  "author": {
+    "name": "Nextmap",
+    "email": "hello@while.sh",
+    "url": "https://while.sh/en/"
+  },
   "homepage": "https://while.sh/en/",
   "repository": "https://github.com/while-sh/while",
   "license": "MIT",
-  "keywords": ["deployment", "paas", "hosting", "postgresql", "mcp", "internal-tools"]
+  "keywords": [
+    "ai-platform",
+    "mcp",
+    "company-data",
+    "hosting",
+    "deployment",
+    "postgresql",
+    "internal-tools",
+    "ai-governance",
+    "paas"
+  ]
 }

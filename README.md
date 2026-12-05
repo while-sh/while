@@ -2,12 +2,14 @@
 
 # while.sh
 
-while (while.sh) hosts the tools you build with Claude or ChatGPT, and you choose who to share them with: your team, a
-client or a supplier with a link and a password, or everyone. Your AI agent deploys a tool in 3 minutes through the
-while.sh MCP server, with no sign-up, and you keep the tool by creating your account. Each tool has its PostgreSQL
-database backed up every day, storage and scheduled jobs, and it can have a custom domain. The credentials for your
-other software stay in while.sh, and the agent never sees them. Making a tool public waits for the approval of a person
-on your team. while.sh works with Claude, ChatGPT, Cursor and any MCP agent. It is hosted in France by Nextmap.
+while (while.sh) is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole
+company: access to your software, with each person's permissions; your tools online, behind your company sign-in;
+your rules, including a person's approval before what you choose. Built and hosted in France by Nextmap.
+
+Over the while.sh MCP server, your agent reads the company's software with your permissions and deploys apps on
+while's hosting: web services, workers and scheduled jobs, each with its PostgreSQL database backed up every day,
+storage and an optional custom domain. The credentials for your other software stay in while.sh, and the agent never
+sees them. It works with Claude, ChatGPT, Cursor and any MCP agent.
 
 This repository holds what you need to connect your agent to while, and example apps that deploy as they are.
 
