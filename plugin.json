@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "while",
-  "version": "1.1.0",
-  "description": "while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's permissions, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules. Built and hosted in France by Nextmap.",
+  "version": "1.2.0",
+  "description": "while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules.",
   "author": {
     "name": "Nextmap",
     "email": "hello@while.sh",
@@ -34,7 +34,7 @@
       "interface": {
         "displayName": "while.sh",
         "shortDescription": "Share tools or put them online",
-        "longDescription": "You built a tool with your AI. It works, but it stays in the conversation, and no one else can use it.\n\nWith while.sh, your AI deploys it, and the tool has its own address in 3 minutes. You choose who uses it. When you share it with your colleagues, only they can use it. A client or a supplier uses it with an access link, valid for 1, 7 or 30 days, and a password your AI never sees. Before it goes online for everyone, a person on your team approves.\n\nThe tool keeps your data, backed up every day. You can put this data back as it was at any point in the last 14 days, once a person has approved. The tool also keeps your files. Its automations run at a set time, every Monday at 8 for example.\n\nIf the tool stops working, your AI reads its errors and its activity. Going back to the previous version takes a few seconds.\n\nYour AI can also read the software your company already uses, once a person connects it in while.sh. The credentials stay in while.sh, and your AI never sees them. A person also approves before someone is given a right. The history shows who did what.\n\nYour tools are hosted in France by Nextmap.",
+        "longDescription": "Your AI made a tool in a conversation. It works, but it stays there, and no one else can use it.\n\nWith while.sh, your AI deploys it, and the tool has its own address in 3 minutes. You choose who uses it. When you share it with your colleagues, only they can use it. A client or a supplier uses it with an access link, valid for 1, 7 or 30 days, and a password. Before it goes online for everyone, a person on your team approves.\n\nThe tool keeps your data, backed up every day. You can put this data back as it was at any point in the last 14 days, once a person has approved. The tool also keeps your files. Its automations run at a set time, every Monday at 8 for example.\n\nIf the tool stops working, your AI reads its errors and its activity. Going back to the previous version takes a few seconds.\n\nYour AI can also read the software your company already uses, once a person connects it in while.sh. The credentials stay in while.sh. They go with each call, and no tool returns them. A person confirms each change to someone's access. The history shows who did what.",
         "developerName": "Nextmap",
         "category": "Developer tools",
         "websiteURL": "https://while.sh/en/",
@@ -85,7 +85,7 @@
           ],
           "negative": [
             {
-              "description": "Secrets are never returned: no tool gives the value of a secret, so the agent cannot show a password; it can say a person manages secrets in while.",
+              "description": "In a conversation, no tool returns the value of a secret or a connection credential. The agent cannot show a password; it can say that a person manages secrets in while.",
               "prompt": "Show me the database password of shop."
             },
             {

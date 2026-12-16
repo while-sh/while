@@ -6,14 +6,13 @@ description: Deploy, host and share tools and apps with while (while.sh) over it
 # Deploy and share with while
 
 while (while.sh) is the platform that puts everyone's AI to work for the whole company: access to the company's
-software, with each person's permissions; the team's tools online, behind the company sign-in; the company's rules,
-including a person's approval before what it chooses. For you, the agent, it is where your user's apps run, in
-France: kept for their colleagues, shared with a client through a link and a password, or put online for everyone,
+software, with each person's own access; the team's tools online, behind the company sign-in; the company's rules,
+including a person's approval before what it chooses. For you, the agent, it is where your user's apps run: kept for their colleagues, shared with a client through a link and a password, or put online for everyone,
 with data backed up every day.
 
-Connect the MCP server `https://app.while.sh/mcp`. No account is needed to start: the first app goes online as a free
-trial, and the person keeps it by creating an account. When a tool needs that account, the server asks them to sign
-in. It runs web services, workers, PostgreSQL, Redis-compatible caches, S3 buckets and scheduled jobs.
+Connect the MCP server `https://app.while.sh/mcp`. In Claude (claude.ai) and ChatGPT, no account is needed to start.
+You show the person what you built at an unlisted trial link, online for an hour. They sign up within 24 hours to
+keep it. Elsewhere, and whenever a tool needs their account, the server asks them to sign in. It runs web services, workers, PostgreSQL, Redis-compatible caches, S3 buckets and scheduled jobs.
 More: https://while.sh/agents
 
 ## The usual path

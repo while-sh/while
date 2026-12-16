@@ -9,7 +9,7 @@
     {
       "name": "while",
       "source": "./",
-      "description": "Access to your company's software with your permissions, and app hosting with PostgreSQL, caches, S3 storage and scheduled jobs, under your rules."
+      "description": "Your company's software, with each person's own access, and app hosting with PostgreSQL, caches, S3 storage and scheduled jobs, under your rules."
     }
   ]
 }
