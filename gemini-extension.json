@@ -1,6 +1,6 @@
 {
   "name": "while",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "The platform that puts everyone's AI to work: access to your software, app hosting, your rules.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

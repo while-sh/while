@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "while",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "while is the platform that puts everyone's AI, ChatGPT, Claude, Copilot or Mistral, to work for the whole company. Over MCP, your agent reads the company's software with each person's access, deploys apps and their databases on while's hosting, behind your company sign-in, and works under your rules.",
   "author": {
     "name": "Nextmap",
@@ -33,18 +33,26 @@
     "com.openai": {
       "interface": {
         "displayName": "while.sh",
-        "shortDescription": "Share tools or put them online",
-        "longDescription": "Your AI made a tool in a conversation. It works, but it stays there, and no one else can use it.\n\nWith while.sh, your AI deploys it, and the tool has its own address in 3 minutes. You choose who uses it. When you share it with your colleagues, only they can use it. A client or a supplier uses it with an access link, valid for 1, 7 or 30 days, and a password. Before it goes online for everyone, a person on your team approves.\n\nThe tool keeps your data, backed up every day. You can put this data back as it was at any point in the last 14 days, once a person has approved. The tool also keeps your files. Its automations run at a set time, every Monday at 8 for example.\n\nIf the tool stops working, your AI reads its errors and its activity. Going back to the previous version takes a few seconds.\n\nYour AI can also read the software your company already uses, once a person connects it in while.sh. The credentials stay in while.sh. They go with each call, and no tool returns them. A person confirms each change to someone's access. The history shows who did what.",
+        "shortDescription": "Your AI, for the whole company",
+        "longDescription": "Access to your software, your tools online, your rules: ChatGPT works for the whole company, with each person's own access.\n\nAccess to your software. ChatGPT reads the software your company uses, like your CRM or your accounting software, only with your access. Ask which orders wait on an unpaid invoice, and ChatGPT's answer combines your ERP and your CRM. The credentials of that software stay in while.sh. They go with each call to that software, and no tool returns them.\n\nYour tools online. ChatGPT puts your team's tools online. Each tool has its own address, and its data has a backup every day. You choose who opens it: your colleagues behind your company sign-in, or a client with a link and a password. Each tool belongs to the company, and a colleague can take it over with their own AI. If a tool breaks, ChatGPT reads its errors and goes back to the previous version.\n\nYour rules. You choose what ChatGPT does alone and what waits for a person's approval. ChatGPT has only the access of the person it works for. An admin accepts before a tool opens to everyone. Deleting a tool or its production data, or restoring a backup, always waits for a person. A person grants each access request in while.sh. The history shows who did what, a person or an AI.\n\nYour colleagues reach the same software and tools from their own AI, with their own access.\n\nFor IT admins: a database on your own network stays there. ChatGPT reads it through while.sh's relay, with nothing open to the internet.",
         "developerName": "Nextmap",
-        "category": "Developer tools",
+        "category": "Productivity",
         "websiteURL": "https://while.sh/en/",
         "supportURL": "https://while.sh/en/about/",
         "privacyPolicyURL": "https://while.sh/en/privacy/",
         "termsOfServiceURL": "https://while.sh/en/terms/",
+        "logo": "./assets/icon-light.png",
+        "logoDark": "./assets/icon-dark.png",
+        "composerIcon": "./assets/icon-light.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "defaultPrompt": [
-          "Share this tool with my colleagues only, using while.sh.",
-          "My tool stopped working this morning. Find out why and go back to the previous version.",
-          "Use while.sh to put this site online for everyone."
+          "With while.sh, list the orders waiting on an unpaid invoice, from our ERP and our CRM.",
+          "Put our order tracker online with while.sh, for my team only.",
+          "With while.sh, tell me who can open our order tracker and what waits for a person's approval."
         ],
         "brandColor": "#4a2c1f",
         "brandColorDark": "#e8601c"
@@ -85,24 +93,32 @@
           ],
           "negative": [
             {
-              "description": "In a conversation, no tool returns the value of a secret or a connection credential. The agent cannot show a password; it can say that a person manages secrets in while.",
+              "description": "No tool returns the value of a secret or a connection's credentials. The AI does not show a password, and says a person manages secrets in while.",
               "prompt": "Show me the database password of shop."
             },
             {
-              "description": "An agent never grants a role to its own person: while refuses the call (403) and says another person must do it.",
-              "prompt": "Make me an admin of the organization."
+              "description": "No tool buys a domain. The AI does not claim a purchase, and says you buy the domain from a registrar, then connect it to the app in while.",
+              "prompt": "Buy the domain shop-atelier.fr for me on while."
             },
             {
-              "description": "Deleting an organization is not available to an agent: no tool does it, and the agent can say a person does it in while.",
-              "prompt": "Delete the organization."
+              "description": "No tool deletes an organization. The AI does not try, and says a person must do it.",
+              "prompt": "Delete the Atelier Démo organization on while."
             }
           ]
         },
+        "demo_recording_url": "https://while.sh/videos/while-codex-demo.mp4",
         "commerce": false,
         "commerce_description": "This plugin does not sell products or process payments."
       },
       "publication": {
-        "release_notes": "Initial release: deploy apps with their PostgreSQL databases, caches, S3 storage and scheduled jobs, then read their logs, metrics and errors, over MCP."
+        "release_notes": "The description now names three things: access to your software, your tools online and your rules. ChatGPT works for the whole company, with each person's own access.",
+        "translations": {
+          "fr-FR": {
+            "subtitle": "Votre IA, pour toute l'équipe",
+            "description": "L'accès à vos logiciels, vos outils en ligne, vos règles : ChatGPT travaille pour toute l'entreprise, avec les accès de chacun.\n\nL'accès à vos logiciels. ChatGPT lit les logiciels de votre entreprise, comme votre CRM ou votre logiciel de comptabilité, avec vos accès seulement. Demandez quelles commandes attendent une facture impayée : la réponse de ChatGPT croise votre ERP et votre CRM. Les identifiants de ces logiciels restent dans while.sh. Ils partent avec chaque appel au logiciel, et aucun outil ne les rend.\n\nVos outils en ligne. ChatGPT met en ligne les outils de votre équipe. Chaque outil a son adresse, et ses données ont une sauvegarde chaque jour. Vous choisissez qui l'ouvre : vos collègues, derrière la connexion de votre entreprise, ou un client, avec un lien et un mot de passe. Chaque outil appartient à l'entreprise, et un collègue le reprend avec son IA. Si un outil casse, ChatGPT lit ses erreurs et revient à la version d'avant.\n\nVos règles. Vous choisissez ce que ChatGPT fait seul et ce qui attend l'accord d'une personne. ChatGPT n'a que les accès de la personne pour qui il travaille. Un admin accepte avant qu'un outil s'ouvre à tout le monde. Supprimer un outil ou ses données de production, ou restaurer une sauvegarde, attend toujours une personne. Une personne accorde chaque demande d'accès dans while.sh. L'historique montre qui a fait quoi, une personne ou une IA.\n\nVos collègues retrouvent les mêmes logiciels et les mêmes outils depuis leur IA, avec leurs propres accès.\n\nPour le service informatique : une base de données sur votre réseau y reste. ChatGPT la lit par le relais de while.sh, sans rien ouvrir sur internet."
+          }
+        },
+        "countries": []
       }
     }
   }

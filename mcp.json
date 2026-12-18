@@ -3,7 +3,25 @@
   "mcpServers": {
     "while": {
       "type": "streamable-http",
-      "url": "https://app.while.sh/mcp"
+      "url": "https://app.while.sh/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://app.while.sh/oauth/authorize",
+            "tokenUrl": "https://app.while.sh/oauth/token",
+            "registrationUrl": "https://app.while.sh/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "defaultScopes": [
+              "read",
+              "deploy"
+            ],
+            "oidcEnabled": false
+          }
+        }
+      }
     }
   }
 }
